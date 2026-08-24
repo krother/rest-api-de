@@ -1,7 +1,10 @@
 REST API Tutorial
 =================
 
-Leistungsstarke APIs mit Python und FastAPI entwickeln.
+**Leistungsstarke APIs mit Python und FastAPI entwickeln.**
+
+.. figure:: fastapi.png
+   :width: 300px
 
 Kursziele
 ---------
@@ -27,6 +30,7 @@ Einige Kapitel enthalten fortgeschrittene Inhalte.
    02-pydantic/README.rst
    03-auth/README.rst
    04-test/README.rst
+   05-crud/datenmodellierung.rst
    05-crud/README.rst
    06-repository/README.rst
    07-bce/README.rst

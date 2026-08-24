@@ -48,7 +48,7 @@ Exercise 3: Bibliotheken installieren
 
 Erstelle einen neuen Ordner für das Kursprojekt und lege die folgende ``pyproject.toml``-Datei dort ab:
 
-.. literalinclude:: pyproject.toml
+.. literalinclude:: 01-hello-world/pyproject.toml
 
 Verwende dann den Paketmanager ``uv``, um eine virtuelle Umgebung zu erstellen.
 Öffne ein Terminal, wechsle in den Projektordner und gib ein:

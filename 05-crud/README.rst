@@ -56,73 +56,6 @@ Das ist wichtig für den Aufbau zuverlässiger APIs:
 - **PUT** ist idempotent (einen Wert zweimal auf X zu setzen ergibt dasselbe Ergebnis)
 - **DELETE** kann idempotent sein oder nicht (Designentscheidung)
 
-Richtlinien zur Wahl von Attributen
------------------------------------
-
-Allgemeine Überlegungen:
-++++++++++++++++++++++++
-
-- halte dich an Namenskonventionen (Groß-/Kleinschreibung usw.)
-- was bedeutet ein fehlender Wert?
-- was bedeutet ein leerer Wert?
-
-**Wie würden deine Attributwerte die folgenden Fälle unterscheiden?**
-
-.. code::
-
-    F: Welche Farbe hat dein Fahrrad?
-
-    A1: Ich weiß es nicht.
-
-    A2: Das sage ich dir nicht.
-
-    A3: Es hat keine.
-
-    A4: Keine der Farben, die du kennst.
-
-Bezeichner:
-++++++++++++
-
-Die Wahl von Bezeichnern ist trickreicher, als man denkt.
-In vielen Fällen sollen deine Bezeichner:
-
-- eindeutig sein
-- dauerhaft sein (nur einmal pro Lebensdauer der API vergeben werden)
-- unvorhersehbar sein (um zu verhindern, dass Angreifer IDs erraten, und für besseres Sharding)
-- nur ASCII-Zeichen verwenden
-- schnell sein (nicht zu lang)
-- informationsdicht sein
-- überprüfbar sein (um Tippfehler zu erkennen)
-- teilbar / leicht zu lesen und zu kopieren sein
-- zufällige Bytes sind gut
-- von UUIDs wird abgeraten (eher lang)
-
-Eine gute Praxis ist es, **Crockford-Base-32-Zeichen** zu verwenden (a-z, 0-9, aber keines von ``ilou``) und den Modulus durch 37 als Prüfsumme anzuhängen.
-
-.. note::
-
-    In vielen Fällen wirst du wollen, dass deine API sich um die Vergabe von Bezeichnern kümmert,
-    obwohl es auch Ausnahmen gibt.
-
-
-Numerische Werte:
-+++++++++++++++++
-
-- gib eine Einheit im Namen an, falls zutreffend
-- erzwinge Grenzwerte (auch weil sich Grenzwerte zwischen Programmiersprachen unterscheiden)
-- wie viel numerische Präzision brauchst du?
-- musst du Floats auf Gleichheit vergleichen (probier 0.1 + 0.2)?
-- auf welche Zeitzone beziehen sich Zeitstempel?
-- erwäge, große Zahlen als Strings zu serialisieren
-
-Zeichenketten-Werte:
-++++++++++++++++++++
-
-- gibt es eine Mindest- oder Maximallänge?
-- gibt es spezielle Werte wie `"default"`?
-- gibt es eine Maximallänge für Werte von Listen?
-- gibt es eine Maximallänge für Schlüssel/Werte von Dictionaries?
-
 
 Exercise 1: Eine Ressourcenstruktur entwerfen
 ---------------------------------------------
@@ -177,25 +110,25 @@ Endpunkte, die der Standardspezifikation folgen, sollten keine Seiteneffekte hab
 .. code::
 
     # neu erstellen
-    POST /items/  -> Item
+    POST /questions/  -> Question
 
     # eins lesen
-    GET /items/<item-id>/ -> Item
+    GET /questions/<question_id>/ -> Question
 
     # mehrere lesen
-    GET /items/ -> [Item]
+    GET /questions/ -> [Question]
 
     # aktualisieren
-    PATCH /items/<item-id>/ -> Item
+    PATCH /questions/<question_id>/ -> Question
 
     # ersetzen
-    PUT /items/<item-id>/ -> Item
+    PUT /questions/<question_id>/ -> Question
 
     # löschen
-    DELETE /items/<item-id> -> None
+    DELETE /questions/<question_id> -> None
 
-    # neues Kindobjekt erstellen
-    POST /items/<item-id>/child/ -> Child
+    # neues Child-Objekt erstellen
+    POST /questions/<question_id>/child/ -> Child
 
 
 

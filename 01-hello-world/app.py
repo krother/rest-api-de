@@ -7,8 +7,8 @@ app = FastAPI()
 @app.get("/")
 def quiz_question():
     return {
-        "topic": "basics",
-        "question": "What file extension should a Python program have?",
+        "topic": "grundlagen",
+        "question": "Welche Dateiendung sollte ein Python-Programm haben?",
         "alternatives": [
         ".py",
         ".pyt",
