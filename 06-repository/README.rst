@@ -43,8 +43,8 @@ Pydantic-Modelle lassen sich leicht in JSON umwandeln und wieder zurück, was f�
    cat3 = Cat.model_validate(data)
 
 
-Exercise 1: Todo-Listen als JSON speichern
-------------------------------------------
+Übung 1: Todo-Listen als JSON speichern
+---------------------------------------
 
 Passe den obigen Code an, um zwei Funktionen zu implementieren:
 
@@ -63,8 +63,8 @@ Passe den obigen Code an, um zwei Funktionen zu implementieren:
 Teste die Funktion.
 
 
-Exercise 2: Aufgaben in DuckDB speichern
-----------------------------------------
+Übung 2: Aufgaben in DuckDB speichern
+-------------------------------------
 
 DuckDB ist eine leichtgewichtige Datenbank-Engine, die keine Servereinrichtung erfordert.
 Installiere sie mit:
@@ -101,8 +101,8 @@ Erstelle eine Verbindung und speichere Aufgaben. Passe den Code an dein Datenmod
    Für persistente Speicherung verwende stattdessen ``duckdb.connect("tasks.db")``.
 
 
-Exercise 3: Aufgaben aus DuckDB lesen
--------------------------------------
+Übung 3: Aufgaben aus DuckDB lesen
+----------------------------------
 
 Frage Aufgaben aus der Datenbank ab und wandle sie zurück in Pydantic-Modelle um:
 
@@ -121,8 +121,8 @@ Frage Aufgaben aus der Datenbank ab und wandle sie zurück in Pydantic-Modelle u
 Teste die Abfragen.
 
 
-Exercise 4: Eine Repository-Klasse implementieren
--------------------------------------------------
+Übung 4: Eine Repository-Klasse implementieren
+----------------------------------------------
 
 Verschiebe den Datenbankcode in eine dedizierte Repository-Klasse in einer separaten Datei ``repository.py``:
 
@@ -169,16 +169,16 @@ Verschiebe den Datenbankcode in eine dedizierte Repository-Klasse in einer separ
     Der Sinn des Repository Pattern ist, dass sich sowohl das Datenmodell als auch das Ressourcenmodell unabhängig voneinander ändern können.
 
 
-Exercise 5: Das Repository in FastAPI verwenden
------------------------------------------------
+Übung 5: Das Repository in FastAPI verwenden
+--------------------------------------------
 
 Verbinde das Repository mit deinen API-Endpunkten.
 
 Stelle sicher, dass deine Todo-Einträge Serverneustarts überdauern.
 
 
-Exercise 6: Schema-Migration diskutieren
-----------------------------------------
+Übung 6: Schema-Migration diskutieren
+-------------------------------------
 
 Wenn sich dein Datenmodell ändert (z.B. durch Hinzufügen eines Felds ``due_date``), können bestehende Daten in der Datenbank inkompatibel werden.
 

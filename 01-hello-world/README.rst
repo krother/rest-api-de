@@ -45,8 +45,8 @@ Hier sind die häufigsten HTTP-Statuscodes, denen du beim Erstellen von APIs beg
      - Internal Server Error
      - Auf dem Server ist etwas schiefgelaufen
 
-Exercise 1: Python-Quiz-API
----------------------------
+Übung 1: Python-Quiz-API
+------------------------
 
 In diesem Tutorial baust du eine Python-Quiz-App über eine REST-API.
 
@@ -58,8 +58,8 @@ Erstelle eine Datei ``app.py`` mit einer minimalen FastAPI-Anwendung:
 
    `fastapi.tiangolo.com/#example <https://fastapi.tiangolo.com/#example>`__
 
-Exercise 2: Die Quiz-App starten
---------------------------------
+Übung 2: Die Quiz-App starten
+-----------------------------
 
 Starte den FastAPI-Entwicklungsserver:
 
@@ -69,8 +69,8 @@ Starte den FastAPI-Entwicklungsserver:
 
 Du solltest sehen, dass das Python-Programm weiterläuft und auf Anfragen von außen wartet.
 
-Exercise 3: Von einem Client aus verbinden
-------------------------------------------
+Übung 3: Von einem Client aus verbinden
+---------------------------------------
 
 Besuche diese URLs in deinem Browser:
 

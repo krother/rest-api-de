@@ -38,8 +38,8 @@ Das zentrale Prinzip ist, dass **Abhängigkeiten nach innen zeigen**: Boundary h
 Die Entity weiß nichts über die äußeren Schichten.
 
 
-Exercise 1: Eine saubere Projektstruktur erstellen
---------------------------------------------------
+Übung 1: Eine saubere Projektstruktur erstellen
+-----------------------------------------------
 
 Richte eine ordentliche Python-Paketstruktur für deine Todo-Listen-API ein.
 
@@ -53,8 +53,8 @@ Aktualisiere ``pyproject.toml``:
 
 .. literalinclude:: pyproject.toml
 
-Exercise 2: Die Ordnerstruktur erstellen
-----------------------------------------
+Übung 2: Die Ordnerstruktur erstellen
+-------------------------------------
 
 Wir wollen eine REST-API mit zwei separaten Anwendungen erstellen: die Pinguin-Vorhersage und die Todo-Liste.
 Richte die folgende Ordnerstruktur ein:
@@ -83,8 +83,8 @@ Richte die folgende Ordnerstruktur ein:
        └── test_todo_list.py
 
 
-Exercise 3: Endpunkte definieren
---------------------------------
+Übung 3: Endpunkte definieren
+-----------------------------
 
 In der ``endpoints.py`` sollen schlanke Endpunkte stehen, die nur die Anfrage- und Antwortobjekte enthalten und sonst nichts. Hier ist ein Beispiel:
 
@@ -126,8 +126,8 @@ In der Haupt-``app.py`` musst du deine Endpunkte importieren:
     `FastAPI-Anleitung zum Verteilen einer App auf mehrere Module <https://fastapi.tiangolo.com/tutorial/bigger-applications/#apirouter>`__
 
 
-Exercise 4: Boundaries definieren
----------------------------------
+Übung 4: Boundaries definieren
+------------------------------
 
 Die Datei ``boundary.py`` enthält öffentliche Funktionen, die andere Teile deines Programms verwenden können.
 Sie sind:
@@ -150,8 +150,8 @@ Sie sind:
     Sie zahlt sich erst bei einer größeren API aus.
 
 
-Exercise 5: Entities erstellen
-------------------------------
+Übung 5: Entities erstellen
+---------------------------
 
 Die Entity-Schicht enthält deine **Business Objects**. Sie ist auch ein guter Ort für dein Repository.
 In der Datei ``models.py`` sammelst du:
@@ -178,8 +178,8 @@ In der Datei ``models.py`` sammelst du:
 Verschiebe das Repository aus dem vorherigen Kapitel nach ``repository.py``.
 
 
-Exercise 6: Die Control-Schicht erstellen
------------------------------------------
+Übung 6: Die Control-Schicht erstellen
+--------------------------------------
 
 Die Control-Schicht enthält deine gesamte Geschäftslogik.
 Erstelle eine Datei ``services.py``.
@@ -207,8 +207,8 @@ Rufe diese Funktionen aus der Boundary-Schicht auf.
     Verwende eigene Exception-Klassen, keine HTTP-Fehler.
 
 
-Exercise 7: Data Transfer Objects
----------------------------------
+Übung 7: Data Transfer Objects
+------------------------------
 
 Manchmal unterscheidet sich dein Datenbankmodell von deinem API-Modell.
 Zum Beispiel könnte die Datenbank zusätzliche Felder speichern, die du nicht offenlegen möchtest.
@@ -222,8 +222,8 @@ Diese Trennung erlaubt dir:
 - berechnete Felder zur Antwort hinzuzufügen
 
 
-Exercise 8: Tests anpassen
---------------------------
+Übung 8: Tests anpassen
+-----------------------
 
 Passe die Imports deiner Tests an.
 Führe dann die Tests aus:

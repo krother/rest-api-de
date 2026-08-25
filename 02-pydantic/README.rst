@@ -13,8 +13,8 @@ FastAPI verwendet Pydantic zur Serialisierung von Anfragen/Antworten
 und macht deine API mit minimalem Code typsicher.
 
 
-Exercise 1: Validierung zum POST-Endpunkt hinzufügen
-----------------------------------------------------
+Übung 1: Validierung zum POST-Endpunkt hinzufügen
+-------------------------------------------------
 
 Um einen POST-Endpunkt zu erstellen, musst du die Anfrage als Pydantic-Modell definieren.
 In diesem Fall enthält sie alle Daten, die zum Beantworten einer Quizfrage nötig sind.
@@ -57,8 +57,8 @@ Teste, dass die Validierung funktioniert, indem du ungültige Daten sendest:
 Beachte, wie Pydantic automatisch Typen validiert und detaillierte Fehlermeldungen zurückgibt.
 
 
-Exercise 2: Ein Response Model definieren
------------------------------------------
+Übung 2: Ein Response Model definieren
+--------------------------------------
 
 Definiere eine weitere Klasse ``AnswerResponse``, die enthält, was die API zurückgeben wird:
 
@@ -84,8 +84,8 @@ Erweitere den POST-Endpunkt entsprechend. Beachte, dass du den Response-Typ als 
 Teste den Endpunkt.
 
 
-Exercise 3: Optionale Felder und Standardwerte
-----------------------------------------------
+Übung 3: Optionale Felder und Standardwerte
+-------------------------------------------
 
 Erweitere dein Modell um optionale Felder und Felder mit Standardwerten:
 
@@ -112,8 +112,8 @@ Sieh dir die Seite ``/docs`` an, um zu sehen, wie optionale Felder unterschiedli
 
 ----
 
-Exercise 4: Verschachtelte Quiz-Informationen hinzufügen
---------------------------------------------------------
+Übung 4: Verschachtelte Quiz-Informationen hinzufügen
+-----------------------------------------------------
 
 Erstelle eine Klasse ``QuizMetadata``, die generelle Informationen über das Quiz enthält.
 Füge das Feld ``metadata`` zur Klasse ``Answer`` hinzu.
@@ -142,8 +142,8 @@ Füge das Feld ``metadata`` zur Klasse ``Answer`` hinzu.
 Überprüfe, dass die verschachtelte Struktur korrekt in der Antwort erscheint.
 
 
-Exercise 5: Zusätzliche Attribute verbieten
--------------------------------------------
+Übung 5: Zusätzliche Attribute verbieten
+----------------------------------------
 
 Schau dir an, was passiert, wenn du ein zusätzliches Feld in die Eingabe oder die Antwort aufnimmst.
 Standardmäßig sollte pydantic zusätzliche Felder ignorieren.
@@ -177,8 +177,8 @@ Füge dieselbe Konfiguration auch dem Anfragemodell hinzu.
 
 ----
 
-Exercise 6: Benutzerdefinierter Validator
------------------------------------------
+Übung 6: Benutzerdefinierter Validator
+--------------------------------------
 
 Für noch strengere Qualitätsprüfungen füge einen Validator hinzu, der sicherstellt, dass die Frage-ID gültig ist (1 bis 50):
 
@@ -213,8 +213,8 @@ Teste den Validator:
 Füge denselben Validator auch zu deinen anderen Endpunkten hinzu.
 
 
-Exercise 7: Field Constraints und Annotated
--------------------------------------------
+Übung 7: Field Constraints und Annotated
+----------------------------------------
 
 Pydantic bietet zwei Möglichkeiten, Einschränkungen hinzuzufügen, ohne eigene Validatoren zu schreiben:
 

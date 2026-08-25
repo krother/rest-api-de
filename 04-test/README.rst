@@ -12,8 +12,8 @@ In diesem Kapitel verwendest du Werkzeuge zur statischen Analyse
 und schreibst Unit-Tests für FastAPI-Endpunkte.
 
 
-Exercise 1: Statische Prüfungen
--------------------------------
+Übung 1: Statische Prüfungen
+----------------------------
 
 Werkzeuge zur statischen Analyse prüfen deinen Code, ohne ihn auszuführen.
 Installiere drei essenzielle Werkzeuge:
@@ -44,8 +44,8 @@ Untersuche die Datei ``pyproject.toml`` und sieh dir an, was sich geändert hat.
 
 Führe alle drei Befehle in deinem Projekt aus und behebe alle gemeldeten Probleme.
 
-Exercise 2: Einen Test erstellen
---------------------------------
+Übung 2: Einen Test erstellen
+-----------------------------
 
 FastAPI stellt einen ``TestClient`` bereit, um Endpunkte zu testen, ohne tatsächlich einen Server zu starten.
 Er ist vollständig kompatibel mit der Bibliothek ``pytest``.
@@ -75,8 +75,8 @@ Installiere pytest und führe den Test aus:
 
 Du solltest sehen, dass der Test fehlschlägt. Versuche, die erwartete Antwort zu ändern, um einen erfolgreichen Test zu sehen.
 
-Exercise 3: POST-Endpunkte testen
----------------------------------
+Übung 3: POST-Endpunkte testen
+------------------------------
 
 Teste deinen Vorhersage-Endpunkt, indem du eine POST-Anfrage mit JSON-Daten sendest:
 
@@ -98,8 +98,8 @@ Schreibe zusätzliche Tests, die Folgendes überprüfen:
 - Der Endpunkt gibt bei ungültiger Eingabe einen 422-Fehler zurück
 
 
-Exercise 4: Fixtures
---------------------
+Übung 4: Fixtures
+-----------------
 
 Fixtures stellen wiederverwendbare Testdaten und Setup-Code bereit.
 Erstelle eine Datei ``tests/conftest.py`` mit gemeinsamen Fixtures:
@@ -140,8 +140,8 @@ Verwende die Fixtures nun in deinen Tests:
 
 
 
-Exercise 5: Für Testbarkeit refaktorieren
------------------------------------------
+Übung 5: Für Testbarkeit refaktorieren
+--------------------------------------
 
 Extrahiere die Geschäftslogik in eine separate Funktion, die ohne FastAPI getestet werden kann.
 Erstelle ein Modul ``quiz.py``:
@@ -172,8 +172,8 @@ Dieser Ansatz macht Unit-Tests schneller und einfacher zu schreiben.
 Außerdem wird dein Code in ``app.py`` schlanker.
 
 
-Exercise 6: Testabdeckung
--------------------------
+Übung 6: Testabdeckung
+----------------------
 
 Analysiere als letzte Prüfung, ob der gesamte Code getestet wurde.
 Installiere pytest-cov:

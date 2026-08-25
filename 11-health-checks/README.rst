@@ -7,8 +7,8 @@ Health Checks
    Add health check endpoints to monitor your API's status.
 
 
-Exercise 1: Basic Health Endpoint
----------------------------------
+Übung 1: Basic Health Endpoint
+------------------------------
 
 Add a simple health check that returns the service status:
 
@@ -19,8 +19,8 @@ Add a simple health check that returns the service status:
        return {"status": "ok"}
 
 
-Exercise 2: Check Dependencies
-------------------------------
+Übung 2: Check Dependencies
+---------------------------
 
 Verify that dependencies (database, external services) are reachable:
 

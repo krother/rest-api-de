@@ -20,8 +20,8 @@ Typ                   Anfrage  Beispiel-URL                              Beschre
 ===================== ======== ========================================= =================================================
 
 
-Exercise 1: Quizdaten untersuchen
----------------------------------
+Übung 1: Quizdaten untersuchen
+------------------------------
 
 In den nächsten Übungen verwenden wir einen Datensatz mit Multiple-Choice-Fragen zu Python.
 Schau dir den Datensatz zunächst an. Das ``json``-Modul ist in jeder Python-Installation enthalten. Lege die Datei :download:`quiz.json` im selben Ordner wie deine App ab.
@@ -47,8 +47,8 @@ Schreibe in eine leere Python-Datei und führe sie aus:
     Die Fragen wurden von Claude anhand meines `Python Basics Material <https://www.academis.eu/python_basics/>`__ als Eingabe generiert.
 
 
-Exercise 2: Einen Endpunkt mit Path Parameters erstellen
---------------------------------------------------------
+Übung 2: Einen Endpunkt mit Path Parameters erstellen
+-----------------------------------------------------
 
 Du wirst alle drei Parametertypen aus der obigen Tabelle ausprobieren.
 Beginnen wir mit **Path Parameters**.
@@ -68,8 +68,8 @@ Füge dann den folgenden Endpunkt hinzu, sodass er einen Fragedatensatz zurückg
 
 Probiere den Endpunkt als rohe URL oder auf der ``docs/``-Seite aus. Du solltest in der Lage sein, Fragedatensätze abzurufen.
 
-Exercise 3: Einen GET-Endpunkt mit Query Parameters erstellen
--------------------------------------------------------------
+Übung 3: Einen GET-Endpunkt mit Query Parameters erstellen
+----------------------------------------------------------
 
 Suchen wir nach Fragen anhand des Themas.
 Diesmal brauchen wir einen Endpunkt mit Filterung.
@@ -93,8 +93,8 @@ Diese werden zu URL-Parametern.
 
     Der Such-Endpunkt muss vor dem anderen Endpunkt mit dem Path Parameter stehen, wenn sich ihre URL-Pfade überschneiden.
 
-Exercise 4: Zusätzliche Validierung
------------------------------------
+Übung 4: Zusätzliche Validierung
+--------------------------------
 
 Python-Type-Hints sind sehr nützlich zur Validierung von Eingabedaten.
 FastAPI übernimmt die Prüfung, daher genügt es oft, die Datentypen anzugeben.
@@ -126,8 +126,8 @@ Füge der Funktion ``find_questions()`` eine Prüfung oder ``try.. except`` hinz
 
 ------
 
-Exercise 5: Eine POST-Anfrage mit Body Parameters erstellen
------------------------------------------------------------
+Übung 5: Eine POST-Anfrage mit Body Parameters erstellen
+--------------------------------------------------------
 
 Bei POST-Anfragen werden Daten im Anfragekörper gesendet, typischerweise als JSON.
 Zusätzlich können beliebige Dateien im Körper gesendet werden, wie E-Mail-Anhänge.
@@ -151,8 +151,8 @@ Hier ist Beispielcode für einen API-Endpunkt:
 Füge dem Funktionskörper eine ``print``-Anweisung hinzu, um die gesendeten Daten zu sehen.
 
 
-Exercise 6: Anfragen mit curl senden
-------------------------------------
+Übung 6: Anfragen mit curl senden
+---------------------------------
 
 Um deine API von der Kommandozeile aus zu testen, benötigst du das Programm ``curl``.
 Öffne ein neues Terminal und teste deine API:
@@ -178,8 +178,8 @@ Um deine API von der Kommandozeile aus zu testen, benötigst du das Programm ``c
     Probiere ``curl -v ...``, um die HTTP-Header zu untersuchen.
 
 
-Exercise 7: Anfrage mit postman senden
---------------------------------------
+Übung 7: Anfrage mit postman senden
+-----------------------------------
 
 Installiere das Werkzeug **postman**.
 

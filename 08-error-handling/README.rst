@@ -7,8 +7,8 @@ Fehlerbehandlung und Logging
    In diesem Kapitel fängst du Fehler ab, die die API erzeugt, und protokollierst sie.
 
 
-Exercise 1: Einen Exception Handler erstellen
----------------------------------------------
+Übung 1: Einen Exception Handler erstellen
+------------------------------------------
 
 FastAPI erlaubt es dir, eigene Exception Handler zu definieren, die Fehler abfangen
 und passende Antworten zurückgeben. Füge deiner ``app.py`` folgenden Code hinzu:
@@ -31,8 +31,8 @@ und passende Antworten zurückgeben. Füge deiner ``app.py`` folgenden Code hinz
 Teste den Handler, indem du einen Endpunkt erstellst, der einen ``IndexError`` auslöst.
 
 
-Exercise 2: In separate Dateien refaktorieren
----------------------------------------------
+Übung 2: In separate Dateien refaktorieren
+------------------------------------------
 
 Verschiebe den Exception Handler in ein separates Modul, um deinen Code organisiert zu halten.
 
@@ -61,8 +61,8 @@ Importiere und registriere den Handler in deiner ``app.py``:
    app.add_exception_handler(IndexError, db_error_handler)
 
 
-Exercise 3: Eigene Exceptions
------------------------------
+Übung 3: Eigene Exceptions
+--------------------------
 
 Definiere eine eigene Exception-Klasse und schreibe einen Exception Handler dafür.
 
@@ -88,8 +88,8 @@ Registriere dafür einen Handler in ``app.py``:
        )
 
 
-Exercise 4: Einen Logger erstellen
-----------------------------------
+Übung 4: Einen Logger erstellen
+-------------------------------
 
 Verwende Pythons Standard-Modul ``logging``, um Nachrichten zu protokollieren, wenn Vorhersagen getroffen werden.
 
@@ -110,7 +110,7 @@ Füge deinem Endpunkt Logging hinzu:
        return {"prediction": result}
 
 
-Exercise 5: Latenz messen
+Übung 5: Latenz messen
 ---------------------------
 
 Verwende ``time.time()``, um die Laufzeit jedes API-Aufrufs zu berechnen und zu protokollieren.
@@ -133,8 +133,8 @@ Verwende ``time.time()``, um die Laufzeit jedes API-Aufrufs zu berechnen und zu 
        return {"prediction": result}
 
 
-Exercise 6: Konfiguration
--------------------------
+Übung 6: Konfiguration
+----------------------
 
 Steuere das Log-Level über eine Umgebungsvariable mithilfe einer ``.env``-Datei.
 

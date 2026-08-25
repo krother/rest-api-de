@@ -7,8 +7,8 @@ Was ist eine REST-API?
    In diesem Kapitel nutzt du eine bestehende REST-API, um zu verstehen, was sie tut.
 
 
-Exercise 1: Öffentlicher Nahverkehr
------------------------------------
+Übung 1: Öffentlicher Nahverkehr
+--------------------------------
 
 Der öffentliche Nahverkehr in Berlin ist über eine REST-API verfügbar. Nutze den Browser, um ein paar Anfragen zu stellen.
 Gehe wie folgt vor:
@@ -18,7 +18,7 @@ Gehe wie folgt vor:
 - kopiere die URLs aus einem der Abschnitte (den Teil zwischen den Anführungszeichen ohne ``curl`` und Suffix)
 - untersuche die Ausgabe
 
-Exercise 2: Reflexion
+Übung 2: Reflexion
 ----------------------
 
 Diskutiert die folgenden Fragen:

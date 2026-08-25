@@ -9,8 +9,8 @@ Bevor du mit der Erstellung von FastAPI-Servern beginnen kannst, musst du ein pa
 - Python-Bibliotheken
 
 
-Exercise 1: Python installieren
--------------------------------
+Übung 1: Python installieren
+----------------------------
 
 Gehe zu `www.python.org/downloads <https://www.python.org/downloads/>`__ und lade die Python-Version für dein System herunter.
 Zum Ausprobieren und Lernen empfehle ich, die **zweitneueste** Version zu verwenden.
@@ -28,8 +28,8 @@ Führe das Installationsprogramm aus.
 
     .. figure:: images/path.png
 
-Exercise 2: VS Code installieren
---------------------------------
+Übung 2: VS Code installieren
+-----------------------------
 
 Lade den Code-Editor **Visual Studio Code** von `code.visualstudio.com/ <https://code.visualstudio.com/>`__ herunter und installiere ihn.
 
@@ -43,8 +43,8 @@ Installiere anschließend die Python-Erweiterung:
 
     Wenn du bereits mit PyCharm vertraut bist, kannst du auch dieses verwenden.
 
-Exercise 3: Bibliotheken installieren
--------------------------------------
+Übung 3: Bibliotheken installieren
+----------------------------------
 
 Erstelle einen neuen Ordner für das Kursprojekt und lege die folgende ``pyproject.toml``-Datei dort ab:
 
