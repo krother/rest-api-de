@@ -1,6 +1,6 @@
 
-Exercise 6: Mocking
--------------------
+Übung 6: Mocking
+----------------
 
 Use mocking to replace dependencies during testing.
 This is useful when your endpoint calls external services or databases.

@@ -31,7 +31,7 @@ uv run make html
 - each chapter has a topic:: directive goal section at the top
 - use === headings for chapter titles
 - use --- headings for exercises
-- each exercise starts with the word "Exercise <number>:"
+- each exercise starts with the word "Übung <number>:"
 - use +++ headings for lv.3 headings
 - max. 3 levels of headings
 - Documentation uses both reStructuredText (`.rst`) and Markdown (`.md`) via myst-parser

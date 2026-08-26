@@ -7,11 +7,11 @@ Best Practices
    Wende gängige Muster für produktionsreife FastAPI-Anwendungen an.
 
 
-.. literalinclude:: request_lifecycle.rst
+.. include:: request_lifecycle.rst
 
 
-Exercise 1: Das OpenAPI-Schema erkunden
----------------------------------------
+Übung 1: Das OpenAPI-Schema erkunden
+------------------------------------
 
 Starte deine FastAPI-App und besuche ``/docs``, um die interaktive Dokumentation zu sehen.
 
@@ -28,8 +28,8 @@ Umgebungsvariablen
 
 .. figure:: env_vars.png
 
-Exercise 2: Konfiguration mit Pydantic-settings
-------------------------------------------------
+Übung 2: Konfiguration mit Pydantic-settings
+--------------------------------------------
 
 
 Verwende ``pydantic-settings``, um Konfiguration aus Umgebungsvariablen zu laden:
@@ -51,8 +51,8 @@ Verwende ``pydantic-settings``, um Konfiguration aus Umgebungsvariablen zu laden
 Setze Werte über Umgebungsvariablen: ``MODEL_PATH=./models/v2.pkl``
 
 
-Exercise 3: Teure Ressourcen zwischenspeichern
-----------------------------------------------
+Übung 3: Teure Ressourcen zwischenspeichern
+-------------------------------------------
 
 Lade Modelle oder Datenbankverbindungen einmalig beim Start:
 

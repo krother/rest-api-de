@@ -57,8 +57,8 @@ Das ist wichtig für den Aufbau zuverlässiger APIs:
 - **DELETE** kann idempotent sein oder nicht (Designentscheidung)
 
 
-Exercise 1: Eine Ressourcenstruktur entwerfen
----------------------------------------------
+Übung 1: Eine Ressourcenstruktur entwerfen
+------------------------------------------
 
 Zeichne ein Klassendiagramm für die **Ressourcenstruktur** einer **Mehrbenutzer-Todo-Listen-Anwendung**.
 Gehe die folgenden Teilaufgaben durch:
@@ -68,8 +68,8 @@ Gehe die folgenden Teilaufgaben durch:
 - Wie sind die Entitäten miteinander verbunden (Eins-zu-viele, Viele-zu-viele)?
 
 
-Exercise 2: Pydantic-Modelle erstellen
---------------------------------------
+Übung 2: Pydantic-Modelle erstellen
+-----------------------------------
 
 Erstelle basierend auf deinem Entwurf Pydantic-Modelle für die Todo-Listen-App.
 Verwende die obige Liste von Richtlinien zur Wahl der Attribute.
@@ -88,8 +88,8 @@ Verwende die obige Liste von Richtlinien zur Wahl der Attribute.
           created_at: datetime | None = None
 
 
-Exercise 3: Verfügbare Ressourcen festlegen
--------------------------------------------
+Übung 3: Verfügbare Ressourcen festlegen
+----------------------------------------
 
 Der Entwurf eines Ressourcenmodells ähnelt stark dem Entwurf eines Datenmodells in anderen Kontexten.
 Es gibt einen bemerkenswerten Unterschied: Nicht alle Entitäten müssen direkt über die API verfügbar sein.
@@ -100,8 +100,8 @@ Bei Eltern-Kind-Beziehungen hast du folgende Optionen:
 
 Das funktioniert, weil JSON-Objekte das Einreichen oder Zurückgeben verschachtelter Objekte erlauben.
 
-Exercise 4: Standard-Endpunkte erstellen
-----------------------------------------
+Übung 4: Standard-Endpunkte erstellen
+-------------------------------------
 
 Erstelle Funktionssignaturen für jede verfügbare Ressource, die die CRUD-Fälle abdecken.
 Hier ist ein Standardsatz von Endpunkten für eine Ressource, der konsistent und idealerweise idempotent ist.

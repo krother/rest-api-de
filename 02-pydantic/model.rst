@@ -13,8 +13,8 @@ FastAPI uses Pydantic for request/response serialization,
 making your API type-safe with minimal code.
 
 
-Exercise 1: Load a Predictive Model
------------------------------------
+Übung 1: Load a Predictive Model
+--------------------------------
 
 Now we will connect a Machine Learning model that predicts a penguin species.
 As input, the model needs the **beak length** and the **body mass** of a penguin.
@@ -37,8 +37,8 @@ Add model loading at the top of your ``app.py``:
         model = pickle.load(f)
 
 
-Exercise 2: Create a POST endpoint with Body Parameter
-------------------------------------------------------
+Übung 2: Create a POST endpoint with Body Parameter
+---------------------------------------------------
 
 To create a POST endpoint, you need to define the request as a Pydantic model.
 In this case it contains all data for the prediction:
@@ -68,8 +68,8 @@ Test that the validation works by sending invalid data:
 Notice how Pydantic automatically validates types and returns detailed error messages.
 
 
-Exercise 3: Define a Response Model
------------------------------------
+Übung 3: Define a Response Model
+--------------------------------
 
 Define another class ``PenguinPredictionOutput`` containing what the API will return:
 
@@ -94,8 +94,8 @@ Extend the POST endpoint accordingly. Note that we can use a **type hint** in th
 
 Test the endpoint.
 
-Exercise 4: Plug in the predictive model
-----------------------------------------
+Übung 4: Plug in the predictive model
+-------------------------------------
 
 Now you need to call the model and extract the result.
 The ``scikit-learn`` library allows to do this with minimal code.
@@ -115,8 +115,8 @@ Try different values and see how the predictions change.
 
 
 
-Exercise 5: Optional and Default Fields
----------------------------------------
+Übung 5: Optional and Default Fields
+------------------------------------
 
 Extend your model to include optional fields and fields with default values:
 
@@ -145,8 +145,8 @@ Check the ``/docs`` page to see how optional fields are displayed differently.
 
 ----
 
-Exercise 6: Add Nested Model Metadata
--------------------------------------
+Übung 6: Add Nested Model Metadata
+----------------------------------
 
 Create a ``ModelMetadata`` class that contains information about the ML model.
 Change the code so that the response of your endpoint looks like this:
@@ -166,8 +166,8 @@ Change the code so that the response of your endpoint looks like this:
 Verify that the nested structure appears correctly in the response.
 
 
-Exercise 7: Forbid Extra Attributes
------------------------------------
+Übung 7: Forbid Extra Attributes
+--------------------------------
 
 See what happens if you include an extra field in the input or the response.
 The default behavior should be that pydantic ignores extra fields.
@@ -201,8 +201,8 @@ Add the same configuration to the output model as well.
 
 ----
 
-Exercise 8: Custom Validator
-----------------------------
+Übung 8: Custom Validator
+-------------------------
 
 For even stricter quality checks, add a validator to ensure the penguin body mass is realistic (between 100g and 20kg):
 
@@ -237,8 +237,8 @@ Test the validator:
 Add a validator for ``bill_length`` (realistic range: 10-60mm).
 
 
-Exercise 9: Field Constraints and Annotated
--------------------------------------------
+Übung 9: Field Constraints and Annotated
+----------------------------------------
 
 Pydantic offers two ways to add constraints without writing custom validators:
 

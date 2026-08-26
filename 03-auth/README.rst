@@ -15,7 +15,11 @@ OAuth2 ist ein Autorisierungsprotokoll, das Zugriff ermöglicht, ohne Passwörte
 Es basiert auf einer dritten Stelle, dem **Auth Server**, um ein Token zu erzeugen.
 Dieses Token wird normalerweise mit einem kryptografischen Algorithmus signiert.
 
-Eine wichtige Annahme in OAuth2 ist, dass eine **sichere Übertragung von Geheimnissen** zwischen dem Auth Server und dem API-Server möglich ist. Dies kann lange vor jeder Anfrage geschehen. Eine wichtige Frage ist, welcher Authentifizierungsquelle deine API vertrauen soll und für wie lange.
+Das OAuth2-Protokoll trifft mehrere Annahmen:
+
+- eine **sichere Übertragung von Geheimnissen** zwischen dem Auth Server und dem API-Server ist möglich. Dies kann lange vor jeder Anfrage geschehen. Eine wichtige Frage ist, welcher Authentifizierungsquelle deine API vertrauen soll und für wie lange.
+- der Client kann sich sicher beim Auth Server identifizieren
+- der Client kann das Token verschlüsselt zum API-Server übertragen
 
 .. mermaid::
 
@@ -37,8 +41,8 @@ In der Praxis werden mehrere Varianten des OAuth2-Prozesses verwendet.
 Zum Beispiel könntest du das signierte JWT bei jeder HTTP-Anfrage senden, oder es einmalig verwenden, um einen kryptografischen Schlüssel für sicheren Datenverkehr auszutauschen. In jedem Fall sollten verschlüsselte **HTTPS**-Verbindungen verwendet werden. Typischerweise wird HTTPS von einem Proxy-Server und nicht von FastAPI übernommen, und wir werden es hier ignorieren.
 
 
-Exercise 1: Ein JWT erstellen und dekodieren
---------------------------------------------
+Übung 1: Ein JWT erstellen und dekodieren
+-----------------------------------------
 
 Installiere die PyJWT-Bibliothek mit Unterstützung für Kryptografie:
 
@@ -67,14 +71,18 @@ Dekodiere das Token in Python:
    decoded = jwt.decode(token, key=secret, algorithms=["HS256"])
    print(decoded)
 
+.. note::
+
+   HS256 ist ein **symmetrischer** Algorithmus. Auf einem Server würdest du typischerweise einen asymmetrischen Algorithmus verwenden.
+
 .. warning::
 
    Es ist entscheidend zu verstehen, dass die vom JWT transportierte Information nicht selbst verschlüsselt ist.
    Jeder Base64-Decoder kann auf die Payload zugreifen, ohne das Geheimnis zu kennen.
    Das Geheimnis kann jedoch verwendet werden, um die **Signatur** im JWT zu prüfen.
 
-Exercise 2: JWT mit RSA signieren
----------------------------------
+Übung 2: JWT mit RSA signieren
+------------------------------
 
 RSA bietet asymmetrische Verschlüsselung: signieren mit einem privaten Schlüssel, verifizieren mit einem öffentlichen Schlüssel.
 
@@ -120,15 +128,15 @@ Verifiziere das Token mit dem öffentlichen Schlüssel:
    print(decoded)
 
 
-Exercise 3: Dependency Injection
---------------------------------
+Übung 3: Dependency Injection
+-----------------------------
 
 FastAPI verwendet **Dependency Injection**, um Authentifizierung zu handhaben.
 Die Abhängigkeit wird von FastAPI aufgelöst, bevor die Funktion aufgerufen wird.
 In der Praxis funktioniert das sehr ähnlich wie das `Decorator Pattern <https://refactoring.guru/design-patterns/decorator>`__, nur dass es syntaktisch huckepack auf Pythons Type-Hint-System reitet.
 
 Erstelle in einem ersten Schritt eine Platzhalterfunktion, die den Injektionsmechanismus demonstriert.
-Die Funktion ``door_check()`` wird FastAPI als Callback-Funktion übergeben. Es ist, als würde man sagen:
+Die Funktion ``get_current_user()`` wird FastAPI als Callback-Funktion übergeben. Es ist, als würde man sagen:
 *"ruf das hier auf, um einen authentifizierten Benutzernamen zu erhalten"*.
 
 .. code-block:: python
@@ -138,7 +146,7 @@ Die Funktion ``door_check()`` wird FastAPI als Callback-Funktion übergeben. Es 
    app = FastAPI()
 
    def get_current_user():
-      print("security here!")
+      print("Sicherheitsprüfung findet jetzt statt!")
       return "Ada"
 
 
@@ -152,12 +160,14 @@ Die Funktion ``door_check()`` wird FastAPI als Callback-Funktion übergeben. Es 
    Ich bin kein großer Fan dieser Design-Lösung. In den meisten anderen Sprachen würdest du eine Klasse oder ein Interface definieren, auf Kosten ein paar weiterer Codezeilen. Ich verstehe auch, dass die Autoren von FastAPI keinen Python-Decorator verwendet haben, weil dieser bereits stark für HTTP-Routen genutzt wird. Ich schätze die Kürze der ``Depends()``-Notation, allerdings ist es zumindest einen kritischen Gedanken wert, für Sicherheit ein Syntaxelement zu verwenden, das eindeutig für etwas anderes gebaut wurde.
 
 
-Exercise 4: Einen Endpunkt schützen
------------------------------------
+Übung 4: Einen Endpunkt schützen
+--------------------------------
 
 Jetzt kannst du den Ansatz mit dem JWT-Token kombinieren, das du zuvor erzeugt hast.
 Dabei simulierst du das Aufsetzen eines Auth-Servers, der JWT-Tokens erzeugt.
 Ersetze die Funktion ``get_current_user()`` durch Folgendes:
+
+Setze für **SECRET_KEY** das beim Generieren des ersten Tokens verwendete secret ein.
 
 .. code-block:: python
 
@@ -175,7 +185,7 @@ Ersetze die Funktion ``get_current_user()`` durch Folgendes:
        token = credentials.credentials
        try:
            payload = jwt.decode(token, SECRET_KEY, algorithms=["HS256"])
-           return payload
+           return payload["username"]
        except jwt.InvalidTokenError:
            raise HTTPException(
                status_code=status.HTTP_401_UNAUTHORIZED,
@@ -186,17 +196,19 @@ Ersetze die Funktion ``get_current_user()`` durch Folgendes:
 
    Der an den Endpunkt zurückgegebene Benutzer ist jetzt ein ``dict``, kein ``str`` mehr.
 
-Teste den Endpunkt:
+Teste den Endpunkt auf: `http://localhost:8000/docs <http://localhost:8000/docs>`__ . Dort sollte ein neuer Knopf **"Authorize"** zu finden sein, wo du das Token einfügen kannst. 
 
 1. Erzeuge ein Token mit dem Code aus Exercise 1
 2. Sende eine Anfrage mit dem Authorization-Header:
+
+Du kannst die Anfrage auch mit **curl** schicken:
 
 .. code-block:: bash
 
    curl -H "Authorization: Bearer <your-token>" http://localhost:8000/protected
 
-Exercise 5: RSA-Tokens
-----------------------
+Übung 5: RSA-Tokens
+-------------------
 
 Falls du für den produktiven Einsatz keinen JWT-Server für OAuth2 aufsetzen möchtest, könntest du stattdessen ein privates/öffentliches Schlüsselpaar verwenden.
 In diesem Fall müsstest du Folgendes tun:
@@ -207,8 +219,8 @@ In diesem Fall müsstest du Folgendes tun:
 4. Der Client greift auf einen Endpunkt zu und sendet das JWT mit
 5. Der Server verifiziert die Signatur mit dem öffentlichen Schlüssel.
 
-Exercise 6: Middleware
-----------------------
+Übung 6: Middleware
+-------------------
 
 Erstelle eine `FastAPI-Middleware <https://fastapi.tiangolo.com/tutorial/middleware/>`__, die für **jede Anfrage** ein Bearer Token validiert, sodass du nicht versehentlich einen einzelnen Endpunkt offenlegst, weil du `Depends()` vergessen hast.
 

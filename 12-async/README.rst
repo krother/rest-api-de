@@ -23,8 +23,8 @@ Verwende normales ``def`` für CPU-lastige Aufgaben oder beim Aufruf synchroner 
    :language: python
 
 
-Exercise 1: Performance vergleichen
------------------------------------
+Übung 1: Performance vergleichen
+--------------------------------
 
 Starte den Server:
 
@@ -48,8 +48,8 @@ Beobachte die Gesamtzeit. Ändere dann ``send_many.py`` so, dass stattdessen ``/
 und führe es erneut aus. Vergleiche die Ergebnisse.
 
 
-Exercise 2: Einen asynchronen Endpunkt testen
----------------------------------------------
+Übung 2: Einen asynchronen Endpunkt testen
+------------------------------------------
 
 Schreibe einen Test für den asynchronen Endpunkt mit ``pytest`` und ``httpx``:
 
