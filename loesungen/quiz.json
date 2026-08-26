@@ -1,0 +1,702 @@
+[
+  {
+    "id": "q01",
+    "topic": "grundlagen",
+    "question": "Welche Dateiendung sollte ein Python-Programm haben?",
+    "alternatives": [
+      ".py",
+      ".pyt",
+      ".python",
+      ".exe"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q02",
+    "topic": "grundlagen",
+    "question": "Welcher Operator wird in Python verwendet, um einer Variable einen Wert zuzuweisen?",
+    "alternatives": [
+      "=",
+      "==",
+      "->",
+      ":="
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q03",
+    "topic": "grundlagen",
+    "question": "Welches der folgenden ist ein gültiger Python-Variablenname?",
+    "alternatives": [
+      "obi_wan_kenobi",
+      "2000imperator",
+      "darth vader",
+      "darth.maul"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q04",
+    "topic": "grundlagen",
+    "question": "Wie viele reservierte Wörter hat Python 3?",
+    "alternatives": [
+      "23",
+      "33",
+      "43",
+      "53"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "q05",
+    "topic": "grundlagen",
+    "question": "Was markiert den Beginn eines eingerückten Codeblocks in Python, z. B. nach einer if- oder for-Anweisung?",
+    "alternatives": [
+      "ein Doppelpunkt (:) am Ende der Zeile",
+      "ein Semikolon (;)",
+      "geschweifte Klammern {}",
+      "das Schlüsselwort 'begin'"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q06",
+    "topic": "grundlagen",
+    "question": "Welches der folgenden ist ein gültiger einzeiliger Kommentar in Python?",
+    "alternatives": [
+      "# this is a comment",
+      "// this is a comment",
+      "<!-- this is a comment -->",
+      "/* this is a comment */"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q07",
+    "topic": "datentypen",
+    "question": "Welchen Datentyp haben die Werte True und False?",
+    "alternatives": [
+      "bool",
+      "int",
+      "str",
+      "NoneType"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q08",
+    "topic": "datentypen",
+    "question": "Welcher dieser Datentypen ist unveränderlich (immutable)?",
+    "alternatives": [
+      "tuple",
+      "list",
+      "dict",
+      "set"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q09",
+    "topic": "datentypen",
+    "question": "Welcher dieser Datentypen ist veränderlich (mutable)?",
+    "alternatives": [
+      "list",
+      "tuple",
+      "string",
+      "int"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q10",
+    "topic": "datentypen",
+    "question": "Was gibt der Ausdruck list(\"ABC\") zurück?",
+    "alternatives": [
+      "['A', 'B', 'C']",
+      "['ABC']",
+      "('A', 'B', 'C')",
+      "'ABC'"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q11",
+    "topic": "datentypen",
+    "question": "Was gibt set([1, 2, 2, 3]) zurück?",
+    "alternatives": [
+      "{1, 2, 3}",
+      "{1, 2, 2, 3}",
+      "[1, 2, 3]",
+      "(1, 2, 3)"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q12",
+    "topic": "operatoren",
+    "question": "Was ergibt a % b, wenn a = 7 und b = 4?",
+    "alternatives": [
+      "3",
+      "1",
+      "1.75",
+      "28"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q13",
+    "topic": "operatoren",
+    "question": "Was ergibt a ** 2, wenn a = 7?",
+    "alternatives": [
+      "49",
+      "14",
+      "9",
+      "7"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q14",
+    "topic": "operatoren",
+    "question": "Was ergibt 7.0 // 4?",
+    "alternatives": [
+      "1.0",
+      "1.75",
+      "2.0",
+      "1"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q15",
+    "topic": "operatoren",
+    "question": "Warum ergibt 0.1 + 0.2 in Python 0.30000000000000004?",
+    "alternatives": [
+      "wegen der binären Darstellung von Gleitkommazahlen",
+      "weil Python einen Fehler in der Addition hat",
+      "weil 0.1 und 0.2 als Zeichenketten behandelt werden",
+      "weil Rundung standardmäßig deaktiviert ist"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q16",
+    "topic": "operatoren",
+    "question": "Was gilt immer für das Ergebnis einer Division (/) zwischen zwei Zahlen in Python?",
+    "alternatives": [
+      "das Ergebnis ist immer eine Gleitkommazahl",
+      "das Ergebnis ist immer eine Ganzzahl",
+      "das Ergebnis behält den Typ des ersten Operanden",
+      "das Ergebnis wird immer auf die nächste ganze Zahl gerundet"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q17",
+    "topic": "strings",
+    "question": "Was ergibt first + last, wenn first = 'Emily' und last = 'Smith'?",
+    "alternatives": [
+      "'EmilySmith'",
+      "'Emily Smith'",
+      "ein TypeError",
+      "'Emily' 'Smith'"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q18",
+    "topic": "strings",
+    "question": "Was gibt name[0] zurück, wenn name = 'Emily Smith'?",
+    "alternatives": [
+      "'E'",
+      "'y'",
+      "'Emily'",
+      "'m'"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q19",
+    "topic": "strings",
+    "question": "Was macht 'Manipulating Strings \\n'.upper()?",
+    "alternatives": [
+      "wandelt alle Buchstaben der Zeichenkette in Großbuchstaben um",
+      "entfernt Leerzeichen aus der Zeichenkette",
+      "kehrt die Zeichenkette um",
+      "macht nur den ersten Buchstaben groß"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q20",
+    "topic": "strings",
+    "question": "Was entfernt die String-Methode strip()?",
+    "alternatives": [
+      "Leerzeichen an beiden Enden der Zeichenkette",
+      "Leerzeichen an beliebiger Stelle in der Zeichenkette",
+      "alle Vokale",
+      "nur Satzzeichen"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q21",
+    "topic": "strings",
+    "question": "Was gibt \"this is text\".split(' ') zurück?",
+    "alternatives": [
+      "['this', 'is', 'text']",
+      "'thisistext'",
+      "['this is text']",
+      "('this', 'is', 'text')"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q22",
+    "topic": "strings",
+    "question": "Was gibt name.find('ing') zurück, wenn die Teilzeichenkette 'ing' NICHT gefunden wird?",
+    "alternatives": [
+      "-1",
+      "0",
+      "None",
+      "es wird ein ValueError ausgelöst"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q23",
+    "topic": "strings",
+    "question": "Gegeben s = 'my fat cat', was ist s[3:6]?",
+    "alternatives": [
+      "'fat'",
+      "'fat '",
+      "'y fa'",
+      "'at c'"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q24",
+    "topic": "strings",
+    "question": "Gegeben s = 'my fat cat', was ist s[-1]?",
+    "alternatives": [
+      "'t'",
+      "'c'",
+      "' '",
+      "'a'"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q25",
+    "topic": "strings",
+    "question": "Gegeben s = 'my fat cat', was ergibt s[::-1]?",
+    "alternatives": [
+      "'tac taf ym'",
+      "'my fat cat'",
+      "'tac fat ym'",
+      "ein SyntaxError"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q26",
+    "topic": "strings",
+    "question": "Gegeben s = 'my fat cat', was ergibt s[1:8:2]?",
+    "alternatives": [
+      "'yftc'",
+      "'y fat c'",
+      "'m a '",
+      "'yftct'"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q27",
+    "topic": "listen",
+    "question": "Welche Methode fügt ein neues Element am Ende einer Liste hinzu?",
+    "alternatives": [
+      "names.append('Marilyn')",
+      "names.add('Marilyn')",
+      "names.insert('Marilyn')",
+      "names.push('Marilyn')"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q28",
+    "topic": "listen",
+    "question": "Was ist der Unterschied zwischen names.sort() und sorted(names)?",
+    "alternatives": [
+      "sort() verändert die Liste direkt (in place), sorted() gibt eine neue sortierte Liste zurück und lässt das Original unverändert",
+      "sie verhalten sich in jeder Hinsicht identisch",
+      "sort() funktioniert nur mit Zeichenketten, sorted() nur mit Zahlen",
+      "sorted() verändert die Liste direkt, sort() gibt eine neue Liste zurück"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q29",
+    "topic": "listen",
+    "question": "Für names = ['Hannah', 'Emily', 'Sarah', 'Emily', 'Maria'], was gibt names.count('Emily') zurück?",
+    "alternatives": [
+      "2",
+      "1",
+      "0",
+      "5"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q30",
+    "topic": "listen",
+    "question": "Wenn d = [1, 2, 3] und e = d[:], und anschließend d.append(4) ausgeführt wird, was ist len(e)?",
+    "alternatives": [
+      "3",
+      "4",
+      "0",
+      "1"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q31",
+    "topic": "listen",
+    "question": "Gegeben table = [['Emma', 20799], ['Olivia', 19674], ['Sophia', 18490]], was gibt table[2][1] zurück?",
+    "alternatives": [
+      "18490",
+      "'Sophia'",
+      "['Sophia', 18490]",
+      "19674"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q32",
+    "topic": "tupel",
+    "question": "Warum sind Tupel im Gegensatz zu Listen als Schlüssel in einem Dictionary erlaubt?",
+    "alternatives": [
+      "Tupel sind unveränderlich, Listen nicht",
+      "Tupel lassen sich schneller erzeugen als Listen",
+      "Tupel können nur Zahlen enthalten",
+      "Listen können nicht mehr als ein Element enthalten"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q33",
+    "topic": "tupel",
+    "question": "Was bewirkt die Anweisung first, last = last, first?",
+    "alternatives": [
+      "sie vertauscht die Werte der Variablen first und last",
+      "sie erzeugt ein neues Tupel namens first_last",
+      "sie löst einen SyntaxError aus",
+      "sie setzt beide Variablen auf None"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q34",
+    "topic": "tupel",
+    "question": "Wenn eine Funktion 'return \"banana\", 0.75' enthält, welcher Objekttyp wird tatsächlich zurückgegeben?",
+    "alternatives": [
+      "ein Tupel",
+      "eine Liste",
+      "ein Dictionary",
+      "zwei getrennte, voneinander unabhängige Werte"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q35",
+    "topic": "dictionaries",
+    "question": "Was passiert, wenn man mit einem nicht existierenden Schlüssel auf ein Dictionary zugreift, z. B. ratios['Ewing']?",
+    "alternatives": [
+      "es wird ein KeyError ausgelöst",
+      "es wird automatisch None zurückgegeben",
+      "es wird eine leere Zeichenkette zurückgegeben",
+      "der Schlüssel wird automatisch mit dem Wert None angelegt"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q36",
+    "topic": "dictionaries",
+    "question": "Was gibt ratios.get('Ewing', 'sorry not found') zurück, wenn 'Ewing' kein Schlüssel in ratios ist?",
+    "alternatives": [
+      "'sorry not found'",
+      "es wird ein KeyError ausgelöst",
+      "None",
+      "der Schlüssel 'Ewing' wird dem Dictionary hinzugefügt"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q37",
+    "topic": "dictionaries",
+    "question": "Wenn 'Alice' bereits ein Schlüssel in persons ist, was bewirkt persons.setdefault('Alice', 1980)?",
+    "alternatives": [
+      "nichts ändert sich, der vorhandene Wert bleibt erhalten",
+      "der Wert wird mit 1980 überschrieben",
+      "es wird ein KeyError ausgelöst",
+      "'Alice' wird aus dem Dictionary entfernt"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q38",
+    "topic": "dictionaries",
+    "question": "Welcher dieser Datentypen ist NICHT als Dictionary-Schlüssel erlaubt?",
+    "alternatives": [
+      "list",
+      "tuple",
+      "string",
+      "integer"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q39",
+    "topic": "dictionaries",
+    "question": "Wenn man 'for name in ratios:' schreibt, wobei ratios ein Dictionary ist, welche Werte nimmt name an?",
+    "alternatives": [
+      "die Schlüssel des Dictionary",
+      "die Werte des Dictionary",
+      "Schlüssel/Wert-Paare als Tupel",
+      "die Indexpositionen"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q40",
+    "topic": "dictionaries",
+    "question": "Was prüft der Ausdruck 'Bob' in ratios, wenn ratios ein Dictionary ist?",
+    "alternatives": [
+      "ob 'Bob' einer der Schlüssel des Dictionary ist",
+      "ob 'Bob' einer der Werte des Dictionary ist",
+      "ob das Dictionary leer ist",
+      "ob 'Bob' im Text irgendeines Wertes vorkommt"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q41",
+    "topic": "schleifen",
+    "question": "Was ergibt list(range(10, 17))?",
+    "alternatives": [
+      "[10, 11, 12, 13, 14, 15, 16]",
+      "[10, 11, 12, 13, 14, 15, 16, 17]",
+      "[11, 12, 13, 14, 15, 16, 17]",
+      "[17, 16, 15, 14, 13, 12, 11]"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q42",
+    "topic": "schleifen",
+    "question": "Was ergibt list(range(17, 10, -1))?",
+    "alternatives": [
+      "[17, 16, 15, 14, 13, 12, 11]",
+      "[17, 16, 15, 14, 13, 12, 11, 10]",
+      "[10, 11, 12, 13, 14, 15, 16]",
+      "[16, 15, 14, 13, 12, 11, 10]"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q43",
+    "topic": "schleifen",
+    "question": "Was bewirkt 'for name, job in zip(names, jobs):' in einer for-Schleife?",
+    "alternatives": [
+      "sie kombiniert bei jedem Durchlauf die entsprechenden Elemente beider Listen zu einem Paar",
+      "sie fügt die beiden Listen zu einer einzigen langen Liste zusammen",
+      "sie erzeugt aus den beiden Listen ein Dictionary",
+      "sie sortiert beide Listen gemeinsam"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q44",
+    "topic": "schleifen",
+    "question": "Was ist das Hauptrisiko einer while-Schleife im Vergleich zu einer for-Schleife?",
+    "alternatives": [
+      "wenn die Bedingung nie False wird, läuft die Schleife endlos",
+      "while-Schleifen können keine Vergleichsoperatoren verwenden",
+      "while-Schleifen können nicht auf zuvor definierte Variablen zugreifen",
+      "while-Schleifen laufen immer genau einmal"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q45",
+    "topic": "bedingungen",
+    "question": "Wie viele elif-Blöcke darf man in einer if-Anweisung schreiben?",
+    "alternatives": [
+      "null oder mehr",
+      "genau einen",
+      "höchstens zwei",
+      "keinen, nur if/else ist erlaubt"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q46",
+    "topic": "bedingungen",
+    "question": "Welcher der folgenden Werte wird in einem booleschen Kontext als False behandelt?",
+    "alternatives": [
+      "[]",
+      "'0'",
+      "1",
+      "'False'"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q47",
+    "topic": "funktionen",
+    "question": "Welches Schlüsselwort wird verwendet, um in Python eine Funktion zu definieren?",
+    "alternatives": [
+      "def",
+      "function",
+      "func",
+      "lambda"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q48",
+    "topic": "funktionen",
+    "question": "In 'def calc_price(fruit, n=1):', was für ein Parameter ist n?",
+    "alternatives": [
+      "optional, er hat einen Standardwert und muss nicht übergeben werden",
+      "obligatorisch, er muss immer übergeben werden",
+      "ein reiner Keyword-Parameter, der explizit benannt werden muss",
+      "ein *args-Parameter, der zusätzliche Werte sammelt"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q49",
+    "topic": "funktionen",
+    "question": "Was ermöglicht **kwargs einer Funktion zu akzeptieren?",
+    "alternatives": [
+      "eine beliebige Anzahl von Schlüsselwortargumenten, gesammelt in einem Dictionary",
+      "eine beliebige Anzahl von Positionsargumenten, gesammelt in einer Liste",
+      "genau zwei Schlüsselwortargumente",
+      "überhaupt keine Argumente"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "q50",
+    "topic": "funktionen",
+    "question": "Warum muss man print() aufrufen, anstatt einfach nur den Namen einer Variable in einem Python-Skript zu schreiben?",
+    "alternatives": [
+      "das alleinige Schreiben eines Variablennamens in einem Skript erzeugt keine sichtbare Ausgabe",
+      "print() wird von der Python-Syntax auf jeder Zeile verlangt",
+      "Variablennamen können in Skripten nicht verwendet werden",
+      "print() wandelt die Variable automatisch in einen String-Typ um"
+    ],
+    "correct": [
+      0
+    ]
+  }
+]
