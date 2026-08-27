@@ -133,37 +133,6 @@ Verwende ``time.time()``, um die Laufzeit jedes API-Aufrufs zu berechnen und zu 
        return {"prediction": result}
 
 
-Übung 6: Konfiguration
-----------------------
-
-Steuere das Log-Level über eine Umgebungsvariable mithilfe einer ``.env``-Datei.
-
-Installiere zunächst das Paket ``python-dotenv``:
-
-.. code-block:: bash
-
-   uv add python-dotenv
-
-Erstelle eine ``.env``-Datei im Wurzelverzeichnis deines Projekts:
-
-.. code-block:: text
-
-   LOG_LEVEL=INFO
-
-Lade die Konfiguration in deiner ``app.py``:
-
-.. code-block:: python
-
-   import os
-   import logging
-   from dotenv import load_dotenv
-
-   load_dotenv()
-
-   log_level = os.getenv("LOG_LEVEL", "INFO")
-   logging.basicConfig(level=getattr(logging, log_level))
-
-
 Reflexionsfragen
 --------------------
 

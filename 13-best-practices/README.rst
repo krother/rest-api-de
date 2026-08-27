@@ -28,27 +28,37 @@ Umgebungsvariablen
 
 .. figure:: env_vars.png
 
-Übung 2: Konfiguration mit Pydantic-settings
---------------------------------------------
 
+Übung 2: Konfiguration von Umgebungsvariablen
+---------------------------------------------
 
-Verwende ``pydantic-settings``, um Konfiguration aus Umgebungsvariablen zu laden:
+Steuere das Log-Level über eine Umgebungsvariable mithilfe einer ``.env``-Datei.
+
+Installiere zunächst das Paket ``python-dotenv``:
 
 .. code-block:: bash
 
-   uv add pydantic-settings
+   uv add python-dotenv
+
+Erstelle eine ``.env``-Datei im Wurzelverzeichnis deines Projekts.
+Du kannst dort beliebige Variablen definieren, z.B. den Log-Level:
+
+.. code-block:: text
+
+   LOG_LEVEL=INFO
+
+Lade die Konfiguration in deiner ``app.py``:
 
 .. code-block:: python
 
-   from pydantic_settings import BaseSettings
+   import os
+   import logging
+   from dotenv import load_dotenv
 
-   class Settings(BaseSettings):
-       model_path: str = "model.pkl"
-       debug: bool = False
+   load_dotenv()
 
-   settings = Settings()
-
-Setze Werte über Umgebungsvariablen: ``MODEL_PATH=./models/v2.pkl``
+   log_level = os.getenv("LOG_LEVEL", "INFO")
+   logging.basicConfig(level=getattr(logging, log_level))
 
 
 Übung 3: Teure Ressourcen zwischenspeichern
@@ -58,9 +68,9 @@ Lade Modelle oder Datenbankverbindungen einmalig beim Start:
 
 .. code-block:: python
 
-   from functools import lru_cache
+   from functools import cache
 
-   @lru_cache
+   @cache
    def get_model():
        return load_model(settings.model_path)
 

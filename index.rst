@@ -37,6 +37,7 @@ Einige Kapitel enthalten fortgeschrittene Inhalte.
    08-error-handling/README.rst
    10-jobs/README.rst
    12-async/README.rst
+   13-best-practices/html.rst
    13-best-practices/README.rst
    links.rst
 

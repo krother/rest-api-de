@@ -26,6 +26,8 @@ Verwende normales ``def`` für CPU-lastige Aufgaben oder beim Aufruf synchroner 
 Übung 1: Performance vergleichen
 --------------------------------
 
+Das Skript :download:`send_many.py` schickt viele parallele Abfragen in kurzer Abfolge.
+
 Starte den Server:
 
 .. code-block:: bash
