@@ -55,7 +55,7 @@ Verwende dann den Paketmanager ``uv``, um eine virtuelle Umgebung zu erstellen.
 
 .. code-block:: bash
 
-    python -m pip install uv
+    curl -LsSf https://astral.sh/uv/install.sh | sh
     uv sync
 
 Du solltest sehen, wie mehrere Pakete heruntergeladen werden. Ein ``.venv``-Ordner sollte erscheinen.

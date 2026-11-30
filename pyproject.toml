@@ -8,7 +8,7 @@ authors = [
 description = "REST API tutorial with FastAPI and Pydantic"
 readme = "README.md"
 classifiers = ["License :: OSI Approved :: MIT License"]
-requires-python = ">=3.12"
+requires-python = ">=3.13.18"
 dependencies = [
     "furo>=2024.8.6",
     "myst-parser>=4.0.1",
